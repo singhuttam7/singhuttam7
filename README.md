@@ -38,6 +38,14 @@ Turns text, documents, images, audio and video into summaries, advisories and pr
 
 `FastAPI` `LangGraph` `Sentence Transformers` `pgvector` `React` `Docker`
 
+flowchart LR
+    A[Text, docs, images,<br>audio, video] --> B[Parsing, OCR,<br>speech-to-text]
+    B --> C[Embeddings]
+    C --> D[(pgvector)]
+    D --> E[RAG retrieval]
+    E --> F[LangGraph<br>orchestration]
+    F --> G[Summaries, advisories,<br>presentations]
+    
 ### [RailOptiX: Railway Block Planning System](https://github.com/singhuttam7/railway-automatic-block-planning)
 *August – September 2026*
 
