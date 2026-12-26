@@ -37,14 +37,6 @@ I build practical AI systems with large language models, retrieval-augmented gen
 Turns text, documents, images, audio and video into summaries, advisories and presentations using RAG, with document parsing, OCR and speech-to-text.
 
 `FastAPI` `LangGraph` `Sentence Transformers` `pgvector` `React` `Docker`
-
-flowchart LR
-    A[Text, docs, images,<br>audio, video] --> B[Parsing, OCR,<br>speech-to-text]
-    B --> C[Embeddings]
-    C --> D[(pgvector)]
-    D --> E[RAG retrieval]
-    E --> F[LangGraph<br>orchestration]
-    F --> G[Summaries, advisories,<br>presentations]
     
 ### [RailOptiX: Railway Block Planning System](https://github.com/singhuttam7/railway-automatic-block-planning)
 *August – September 2026*
