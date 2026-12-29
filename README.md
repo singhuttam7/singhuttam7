@@ -94,44 +94,6 @@ pie showData
 
 </div>
 
-## 🐍 Contribution Snake
-name: Generate contribution snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=purple
-            dist/snake-dark.svg?palette=github-dark&color_snake=purple
-
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake-dark.svg" />
-  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake.svg" />
-</picture>
-</div>
-
 ## 🚀 Featured Work
 
 | Project | What it does | Built with |
