@@ -90,7 +90,7 @@ My current focus is **Generative AI**: retrieval-augmented generation, agentic w
 
 **Public repositories by area**
 
-<img src="./pie.svg" width="100%" alt="Web and Mobile 15, CS Fundamentals 11, ML, DL and Optimisation 9, Generative AI and Agents 7" />
+<img src="./pie-dark.svg" width="100%" alt="Web and Mobile 15, CS Fundamentals 11, ML, DL and Optimisation 9, Generative AI and Agents 7" />
 
 </td>
 </tr>
