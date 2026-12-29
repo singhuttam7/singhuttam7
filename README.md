@@ -29,13 +29,6 @@ My current focus is **Generative AI**: retrieval-augmented generation, agentic w
 | Qualification | Institution | Score |
 |---|---|---|
 | B.Tech, CSE (Data Science & AI) | IIIT Senapati, Manipur | CGPI 8.46/10 *(up to 5th semester)* |
-| Senior Secondary (XII) | Oasis Sainik School, Rajasthan | 87.20% |
-| Secondary (X) | Oasis Sainik School, Rajasthan | 90% |
-
-### 🏅 Leadership and Activities
-
-- Jury member for a college hackathon, evaluating project demonstrations and presentations
-- Participated in a college-level hackathon as part of a development team
 
 ## 🛠️ Tech Stack
 
