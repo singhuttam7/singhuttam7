@@ -9,38 +9,33 @@
 
 </div>
 
-## 🧭 About Me
+## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
+I am a Computer Science and Engineering undergraduate specializing in **Data Science and AI** at **IIIT Senapati, Manipur**, and a **Research Intern at IIT Ropar**. I enjoy taking an AI idea from experiment to working application: preparing data, building models and serving them through APIs and web interfaces.
 
-I'm a **B.Tech CSE (Data Science & AI)** student at **IIIT Senapati, Manipur**, currently a **Research Intern at IIT Ropar**.
+My current focus is **Generative AI**: retrieval-augmented generation, agentic workflows with LangGraph and LangChain, and multimodal content processing. This builds on hands-on study of machine learning, deep learning, NLP and computer vision, documented across my public repositories.
 
-I build practical AI applications using **LLMs, RAG, embeddings** and **workflow orchestration**.
+### 🔬 Research
 
-- 🔬 Working on URL-based vs. local image comparison, barcode-based dataset preparation and a semi-supervised learning paper
-- 🚀 Building a GenAI content transformation platform
-- ♟️ Off the keyboard: chess, novels, movies and web series
+**Research Intern, IIT Ropar** (December 2026)
+- URL-based vs. local image comparison
+- Barcode-based ground-truth dataset collection and preparation
+- Implementation of a semi-supervised learning research paper
 
-</td>
-<td width="45%" valign="top">
+**Research interests:** Large Language Models · NLP · Information Retrieval · RAG · AI Systems
 
-```yaml
-name: Uttam Kumar Singh
-role: Research Intern @ IIT Ropar
-degree: B.Tech CSE (DS & AI)
-cgpi: 8.46   # up to 5th semester
-interests:
-  - Generative AI & LLMs
-  - NLP
-  - Information Retrieval & RAG
-  - AI Systems
-```
+### 🎓 Education
 
-</td>
-</tr>
-</table>
+| Qualification | Institution | Score |
+|---|---|---|
+| B.Tech, CSE (Data Science & AI) | IIIT Senapati, Manipur | CGPI 8.46/10 *(up to 5th semester)* |
+| Senior Secondary (XII) | Oasis Sainik School, Rajasthan | 87.20% |
+| Secondary (X) | Oasis Sainik School, Rajasthan | 90% |
+
+### 🏅 Leadership and Activities
+
+- Jury member for a college hackathon, evaluating project demonstrations and presentations
+- Participated in a college-level hackathon as part of a development team
 
 ## 🛠️ Tech Stack
 
@@ -79,21 +74,14 @@ interests:
 
 ## 📈 Activity Overview
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Focus area | Representative work |
+|---|---|
+| Generative AI and agents | RAG pipelines, multi-agent systems, AI video assistant |
+| Deep learning and NLP | Emotion classification with RNN, LSTM, GRU and BiGRU |
+| Applied machine learning | Explainable credit risk analysis |
+| Optimisation | Railway maintenance block planning |
 
-**Recent focus areas:**
-
-- 🤖 Generative AI, RAG and agentic workflows
-- 🧠 Deep learning and NLP
-- 📊 Explainable ML for credit risk
-- 🚆 Optimisation for railway maintenance planning
-
-**Recent projects:** [`genai-content-transformation-platform`](https://github.com/singhuttam7/genai-content-transformation-platform) · [`railway-automatic-block-planning`](https://github.com/singhuttam7/railway-automatic-block-planning)
-
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
 ```mermaid
 pie showData
@@ -104,11 +92,18 @@ pie showData
     "Generative AI and Agents" : 7
 ```
 
-</td>
-</tr>
-</table>
+</div>
 
-## 🚀 Featured Projects
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake-dark.svg" />
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake.svg" />
+</picture>
+</div>
+
+## 🚀 Featured Work
 
 | Project | What it does | Built with |
 |---|---|---|
