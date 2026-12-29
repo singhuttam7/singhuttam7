@@ -1,66 +1,138 @@
-Uttam Kumar Singh, AI / ML Developer and Research Intern at IIT Ropar
+<div align="center">
 
-LinkedIn Kaggle Gmail
+<img width="100%" src="./banner.svg" alt="Uttam Kumar Singh, AI / ML Developer and Research Intern at IIT Ropar" />
 
-👨‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uttam-singh-b936a1310/)
+[![Kaggle](https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/uttamkumarsingh7)
+[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhuttam786790@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=singhuttam7&style=for-the-badge&label=PROFILE+VIEWS&color=1e3a8a)
 
-I am a Computer Science and Engineering undergraduate specializing in Data Science and AI at IIIT Senapati, Manipur, and a Research Intern at IIT Ropar. I enjoy taking an AI idea from experiment to working application: preparing data, building models and serving them through APIs and web interfaces.
+</div>
 
-My current focus is Generative AI: retrieval-augmented generation, agentic workflows with LangGraph and LangChain, and multimodal content processing. This builds on hands-on study of machine learning, deep learning, NLP and computer vision, documented across my public repositories.
+## 👨‍💻 About Me
 
-🔬 Research
+I am a Computer Science and Engineering undergraduate specializing in **Data Science and AI** at **IIIT Senapati, Manipur**, and a **Research Intern at IIT Ropar**. I enjoy taking an AI idea from experiment to working application: preparing data, building models and serving them through APIs and web interfaces.
 
-Research Intern, IIT Ropar (December 2026)
+My current focus is **Generative AI**: retrieval-augmented generation, agentic workflows with LangGraph and LangChain, and multimodal content processing. This builds on hands-on study of machine learning, deep learning, NLP and computer vision, documented across my public repositories.
 
-URL-based vs. local image comparison
-Barcode-based ground-truth dataset collection and preparation
-Implementation of a semi-supervised learning research paper
+### 🔬 Research
 
-Research interests: Large Language Models · NLP · Information Retrieval · RAG · AI Systems
+**Research Intern, IIT Ropar** (December 2026)
+- URL-based vs. local image comparison
+- Barcode-based ground-truth dataset collection and preparation
+- Implementation of a semi-supervised learning research paper
 
-🎓 Education
-Qualification	Institution	Score
-B.Tech, CSE (Data Science & AI)	IIIT Senapati, Manipur	CGPI 8.46/10 (up to 5th semester)
-Senior Secondary (XII)	Oasis Sainik School, Rajasthan	87.20%
-Secondary (X)	Oasis Sainik School, Rajasthan	90%
-🏅 Leadership and Activities
-Jury member for a college hackathon, evaluating project demonstrations and presentations
-Participated in a college-level hackathon as part of a development team
-🛠️ Tech Stack
+**Research interests:** Large Language Models · NLP · Information Retrieval · RAG · AI Systems
 
+### 🎓 Education
 
+| Qualification | Institution | Score |
+|---|---|---|
+| B.Tech, CSE (Data Science & AI) | IIIT Senapati, Manipur | CGPI 8.46/10 *(up to 5th semester)* |
+| Senior Secondary (XII) | Oasis Sainik School, Rajasthan | 87.20% |
+| Secondary (X) | Oasis Sainik School, Rajasthan | 90% |
 
+### 🏅 Leadership and Activities
 
+- Jury member for a college hackathon, evaluating project demonstrations and presentations
+- Participated in a college-level hackathon as part of a development team
 
+## 🛠️ Tech Stack
 
-📈 Activity Overview
-<table> <tr> <td width="45%" valign="middle">
+<div align="center">
 
-Recent focus areas
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,dart,js,mysql,postgres" alt="Python, C, C++, Java, Dart, JavaScript, MySQL, PostgreSQL" />
 
-🤖 Generative AI: RAG pipelines, multi-agent systems, AI video assistant
-🧠 Deep learning and NLP: emotion classification with RNN, LSTM, GRU and BiGRU
-📊 Applied ML: explainable credit risk analysis
-🚆 Optimisation: railway maintenance block planning
-</td> <td width="55%" align="center" valign="middle">
+<br/><br/>
 
-Public repositories by area
+![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-4682B4?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-2E8B57?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-Web and Mobile 15, CS Fundamentals 11, ML, DL and Optimisation 9, Generative AI and Agents 7
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FC521F?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![OR-Tools](https://img.shields.io/badge/Google_OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white)
 
-</td> </tr> </table>
-🐍 Contribution Snake
+<br/>
 
-🚀 Featured Work
-Project	What it does	Built with
-GenAI Content Transformation Platform (in progress)	Turns text, documents, images, audio and video into summaries, advisories and presentations using RAG	FastAPI, LangGraph, pgvector, React
-RailOptiX	Prioritises railway maintenance tasks and schedules maintenance blocks, with what-if re-optimisation	OR-Tools, FastAPI, React, PostgreSQL
-Credence	Predicts loan default risk with calibrated, explainable models	XGBoost, SHAP
-Movie Recommendation System	Recommends similar titles and extracts structured movie details with an LLM	TF-IDF, Grok, FastAPI, Streamlit
-📊 GitHub Stats
+<img src="https://skillicons.dev/icons?i=html,css,react,flutter,fastapi,git,github,docker" alt="HTML, CSS, React, Flutter, FastAPI, Git, GitHub, Docker" />
 
-📫 Let's Connect
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-LinkedIn GitHub Kaggle Gmail
+</div>
 
-Open to AI/ML internships, research collaborations and full-time roles
+## 📈 Activity Overview
+
+<table>
+<tr>
+<td width="45%" valign="middle">
+
+**Recent focus areas**
+
+- 🤖 **Generative AI:** RAG pipelines, multi-agent systems, AI video assistant
+- 🧠 **Deep learning and NLP:** emotion classification with RNN, LSTM, GRU and BiGRU
+- 📊 **Applied ML:** explainable credit risk analysis
+- 🚆 **Optimisation:** railway maintenance block planning
+
+</td>
+<td width="55%" align="center" valign="middle">
+
+**Public repositories by area**
+
+<img src="./pie.svg" width="100%" alt="Web and Mobile 15, CS Fundamentals 11, ML, DL and Optimisation 9, Generative AI and Agents 7" />
+
+</td>
+</tr>
+</table>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake-dark.svg" />
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake.svg" />
+</picture>
+</div>
+
+## 🚀 Featured Work
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**GenAI Content Transformation Platform**](https://github.com/singhuttam7/genai-content-transformation-platform) *(in progress)* | Turns text, documents, images, audio and video into summaries, advisories and presentations using RAG | FastAPI, LangGraph, pgvector, React |
+| [**RailOptiX**](https://github.com/singhuttam7/railway-automatic-block-planning) | Prioritises railway maintenance tasks and schedules maintenance blocks, with what-if re-optimisation | OR-Tools, FastAPI, React, PostgreSQL |
+| [**Credence**](https://github.com/singhuttam7/Credence-Credit-Risk-Analysis) | Predicts loan default risk with calibrated, explainable models | XGBoost, SHAP |
+| [**Movie Recommendation System**](https://github.com/singhuttam7/Movie_Recommendation_system) | Recommends similar titles and extracts structured movie details with an LLM | TF-IDF, Grok, FastAPI, Streamlit |
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=singhuttam7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<div align="center">
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uttam-singh-b936a1310/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/singhuttam7)
+[![Kaggle](https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/uttamkumarsingh7)
+[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhuttam786790@gmail.com)
+
+*Open to AI/ML internships, research collaborations and full-time roles*
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:102a43,100:b6d4e8&height=100&section=footer" alt="" />
