@@ -24,12 +24,6 @@ My current focus is **Generative AI**: retrieval-augmented generation, agentic w
 
 **Research interests:** Large Language Models · NLP · Information Retrieval · RAG · AI Systems
 
-### 🎓 Education
-
-| Qualification | Institution | Score |
-|---|---|---|
-| B.Tech, CSE (Data Science & AI) | IIIT Senapati, Manipur | CGPI 8.46/10 *(up to 5th semester)* |
-
 ## 🛠️ Tech Stack
 
 <div align="center">
