@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=220&section=header&text=Uttam%20Kumar%20Singh&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Developer%20%C2%B7%20Research%20Intern%20%40%20IIT%20Ropar&descSize=18&descAlignY=58" alt="Uttam Kumar Singh" />
+<img width="100%" src="./banner.svg" alt="Uttam Kumar Singh, AI / ML Developer and Research Intern at IIT Ropar" />
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uttam-singh-b936a1310/)
 [![Kaggle](https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/uttamkumarsingh7)
@@ -74,24 +74,35 @@ My current focus is **Generative AI**: retrieval-augmented generation, agentic w
 
 ## 📈 Activity Overview
 
-| Focus area | Representative work |
-|---|---|
-| Generative AI and agents | RAG pipelines, multi-agent systems, AI video assistant |
-| Deep learning and NLP | Emotion classification with RNN, LSTM, GRU and BiGRU |
-| Applied machine learning | Explainable credit risk analysis |
-| Optimisation | Railway maintenance block planning |
+<table>
+<tr>
+<td width="45%" valign="middle">
+
+**Recent focus areas**
+
+- 🤖 **Generative AI:** RAG pipelines, multi-agent systems, AI video assistant
+- 🧠 **Deep learning and NLP:** emotion classification with RNN, LSTM, GRU and BiGRU
+- 📊 **Applied ML:** explainable credit risk analysis
+- 🚆 **Optimisation:** railway maintenance block planning
+
+</td>
+<td width="55%" align="center" valign="middle">
+
+**Public repositories by area**
+
+<img src="./pie.svg" width="100%" alt="Web and Mobile 15, CS Fundamentals 11, ML, DL and Optimisation 9, Generative AI and Agents 7" />
+
+</td>
+</tr>
+</table>
+
+## 🐍 Contribution Snake
 
 <div align="center">
-
-```mermaid
-pie showData
-    title Public repositories by area
-    "Web and Mobile" : 15
-    "CS Fundamentals and Programming" : 11
-    "ML, DL and Optimisation" : 9
-    "Generative AI and Agents" : 7
-```
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake-dark.svg" />
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/singhuttam7/singhuttam7/output/snake.svg" />
+</picture>
 </div>
 
 ## 🚀 Featured Work
@@ -124,4 +135,4 @@ pie showData
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=100&section=footer" alt="" />
